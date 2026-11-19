@@ -5,7 +5,7 @@ draft: False
 ---
 
 > "it's like if the girl from the ring but if instead of snapping your neck it turns you vegan" 
-> - morgan mayday
+> - may
 
 
 > "I think it is a great shame that i do not get the chance to interact with you more often"

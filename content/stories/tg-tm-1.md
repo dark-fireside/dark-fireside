@@ -4,7 +4,7 @@ date: 2026-06-14T15:36:44-05:00
 draft: false
 series: "TRANS/GRESS//TRANS/MIT"
 number: 001
-warnings: surveilance, implied rape
+warnings: surveillance, implied rape
 ---
 
 My body ached.
