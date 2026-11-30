@@ -45,6 +45,7 @@ badges = [
     { ImageURL = "/badges/unreality.gif", IsNotLink = true },
     { ImageURL = "/badges/tom-scott.png", IsNotLink = true },
     { ImageURL = "/badges/may.png", LinkURL = "https://immay.online" },
+    { ImageURL = "/badges/tensorwitch.png", LinkURL = "https://tensorwit.ch" },
 ]
 
 
