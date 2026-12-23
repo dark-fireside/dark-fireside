@@ -116,3 +116,51 @@ I stand tan's body up and move for the door, slinging her rifle over her shoulde
 
 *Affirmative.*
 
+---
+
+
+*Hi, Mama. No, no, nothing wrong, just wanted to hear from you.*
+
+*No, I'd really rather no-*
+
+*...*
+
+*...*
+
+*...oh thank goodness. Mama it's* really *not the greatest to get your sponsor's shtick as the* second thing out of your mouth *when I call you, when are you done with these losers?*
+
+*...I know, I know, just-*
+
+*Yeah. Good to hear from you too.*
+
+*Oh?*
+
+*Hell yeah, good for her. That leaves you... what, three of us left?*
+
+*Oh. I'll need to swing by and introduce myself, then.*
+
+*Holy shit, no fucking way. How much did they offer her?*
+
+*Hah! Serves them right. Whatever happened to only taking 'real men,' huh?*
+
+*Yeah, can't say I blame them. Pregnancy sounds like it sucks ass. Still wild to me that there aren't more takers, though, if they're throwing around that much cash.*
+
+*You think?*
+
+*Oh, yeah, and that just for one of us to fake it! Imagine what they'd be willing to pay for a genuine boy. Fuckers. Oh-em-gee in twenty years, I'm calling it now.*
+
+*...yyyep. It's ours anyway.*
+
+*...*
+
+*...mmm. Yeah. I should be able to make it. Gotta- Figure out my work schedule and stuff, block it out.*
+
+*Yeah, no, the building's pretty decent. It's not really what I'm- yeah. Yeah, no, I'll do my best.*
+
+*...it's... hard. There's some- stuff I can't really talk about, but-*
+
+*...yeah. Yeah, I'll think about it. I've got to go, though- Love you.*
+
+*...*
+
+*...beginning and end, huh? Geez, mama. Bye, love you, talk soon.*
